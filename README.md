@@ -1,8 +1,8 @@
-ML/AI Engineer interested in training systems, inference, research implementations, and practical AI products.
+ml/ai person, love working on the whole stack
 
-## ⚙️ ML Engineering / Systems / Inference
+## ⚙️ systems
 
-- [leash](https://github.com/triloy8/leash): reusable runtime for training loops, DDP, checkpointing, logging, objectives, data utilities, and basic generation across generative model projects.
+- [leash](https://github.com/triloy8/leash): torch based training stack
 - [text-diffusion-inference](https://github.com/triloy8/text-diffusion-inference): text diffusion inference stack shaped around practical serving and deployment concerns.
 - [triton-playground](https://github.com/triloy8/triton-playground): experiments with Triton kernels and low-level performance work.
 
@@ -16,12 +16,3 @@ ML/AI Engineer interested in training systems, inference, research implementatio
 
 - [shepherd](https://github.com/triloy8/shepherd): opinionated application layer around Codex app-server.
 - [retriever](https://github.com/triloy8/retriever): Pythonic RAG system for RSS feeds.
-
-## 🦀 Rust
-
-- [ragfeed-rs](https://github.com/triloy8/ragfeed-rs): Rust implementation of retrieval workflows for RSS feeds.
-- [rust-web-server](https://github.com/triloy8/rust-web-server): multithreaded web server built in Rust.
-
-## ✍️ Elsewhere
-
-- [triloy8.github.io](https://github.com/triloy8/triloy8.github.io): blog, notes, and longer-form writing.
