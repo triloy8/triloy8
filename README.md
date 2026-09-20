@@ -2,7 +2,6 @@ ml/ai person
 
 ## ⚙️ systems
 
-- [leash](https://github.com/triloy8/leash): torch based training stack
 - [text-diffusion-inference](https://github.com/triloy8/text-diffusion-inference): LLaDA first inference server
 - [triton-playground](https://github.com/triloy8/triton-playground): triton kernel bench
 
