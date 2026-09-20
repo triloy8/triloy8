@@ -8,7 +8,6 @@ ml/ai person
 
 ## 🧪 research
 
-- [transformerlm](https://github.com/triloy8/transformerlm): transformer exps using `leash`
 - [minSD15](https://github.com/triloy8/minSD15): from scratch SD 1.5 sampling pipeline
 - [generative-dungeon-maps](https://github.com/triloy8/generative-dungeon-maps): generating dungeon maps using deep q-learning and ppo
 
