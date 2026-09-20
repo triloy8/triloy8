@@ -1,4 +1,4 @@
-ml/ai person, love working on the whole stack
+ml/ai person
 
 ## ⚙️ systems
 
