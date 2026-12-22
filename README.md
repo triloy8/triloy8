@@ -12,5 +12,5 @@ ml/ai person
 
 ## 🤖 ai eng
 
-- [shepherd](https://github.com/triloy8/shepherd): runtime layer for claude/codex w/ a web and discord surface
+- [shepherd](https://github.com/triloy8/shepherd): multi-node runtime layer for codex/agy/cc w/ a web surface
 - [retriever](https://github.com/triloy8/retriever): fully pythonic rag for rss feeds
